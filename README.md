@@ -1,8 +1,26 @@
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/iwansusilopurnomo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iwansusilopurnomo@gmail.com) 
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=iwansusilopurnomo"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=iwansusilopurnomo&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=iwansusilopurnomo&mode=dark&v=2026-11-11" width="100%" alt="Iwan Susilo Purnomo's code pet" />
+</picture></a>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Ubiquiti](https://img.shields.io/badge/ubiquiti-%230559C9.svg?style=for-the-badge&logo=ubiquiti&logoColor=white)
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
----
-[![](https://visitcount.itsvg.in/api?id=iwansusilopurnomo&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=iwansusilopurnomo&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=iwansusilopurnomo&mode=dark&v=2026-11-11" width="100%" alt="About Iwan Susilo Purnomo: Product-minded developer" />
+</picture>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=iwansusilopurnomo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F237528733%3Fu%3Dc19303c57b5dcddf8904ecda6d97ffd376244e12%26v%3D4" alt="iwansusilopurnomo stack visual" />
+</p>
+
+<a href="https://github.com/iwansusilopurnomo/iwansusilopurnomo"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iwansusilopurnomo&i=0&r=iwansusilopurnomo&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iwansusilopurnomo&i=0&r=iwansusilopurnomo&mode=dark&v=2026-11-11" width="49%" alt="iwansusilopurnomo: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=iwansusilopurnomo&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=iwansusilopurnomo&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/iwansusilopurnomo">GitHub</a> · <a href="https://x.com/iwanssilo">X</a>
+
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=iwansusilopurnomo">GitSkins</a></sub>
